@@ -2,6 +2,37 @@ Stego Suite uses [Hatch](https://hatch.pypa.io) for dependency management and vi
 
 Once you have hatch, all you need to do is run `hatch run main` in the repository root to launch the app. Hatch will automatically take care of running the app in a virtual environment with the necessary dependencies.
 
+## Manual installation
+These are the instructions if you want to get the project running but hatch isn't working.
+
+1. have [python 3.11](https://www.python.org/downloads/release/python-3110/) installed
+
+2. clone the repo
+```shell
+$ git clone https://github.com/Artemis21/pydis-jam23/blob/main/pyproject.toml
+```
+3. move into the directory 
+```shell
+$ cd pydis-jam23/
+```
+> 3.1 at this point you can also activate a venv if you want: `python -m venv venv`
+
+4.  install dependencies 
+```shell
+$ pip install numpy~=1.25.1 Flask~=2.3.3 Pillow~=10.0.0
+```
+5. run the project
+
+> 5.1. To open the GUI:
+``` shell
+$ python -m src.pydis_jam23
+```
+
+> 5.2. to display CLI help
+```shell
+$ python -m src.pydis_jam23 -h
+```
+
 ## Development
 
 There are some extra hatch commands set up for development:
