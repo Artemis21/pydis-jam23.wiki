@@ -13,40 +13,39 @@ The following codecs are implemented:
 TODO
 
 ## Edges: Edge Embedding
-To hide the data this codec uses the Edges of Objects detected in the image.
-This aims to ensure that the data can not be read by someone looking at all the Least Significant Bits in the image
 
-This Method only works if the image has more then one channel and each channel is represented by one byte per pixel.
-For it to achieve good results the image should not be to uniform.
+To hide the data this codec uses the edges of objects detected in the image.
+This aims to ensure that the data can not be read by someone looking at all the least significant bits in the image
 
-### 
+This method only works if the image has more then one channel and each channel is represented by one byte per pixel.
+For it to achieve good results the image should not be too uniform.
 
 ***
 #### The process 
 
 The codec starts by splitting by splitting a image into its three channels.
-Then one channel is chosen and a Edge detection algorithm is used on it.
+Then one channel is chosen and an edge detection algorithm is used on it.
 
 Using this image as an example:
 
 ![mountain](https://github.com/Artemis21/pydis-jam23/assets/62175543/f384b6a3-59e9-4791-a77d-ec9a20fca5d6)
 
-In this example the blue channel will be chosen. This would be the greyscale image of the edges that have been detected in it:
+In this example the blue channel will be chosen. This would be the grey scale image of the edges that have been detected in it:
 
 ![blue](https://github.com/Artemis21/pydis-jam23/assets/62175543/d565c80d-26f2-4ee8-a282-20d800baea68)
 
-To encode the data, we first need to encode which channel has been chosen. This is done by setting the Least Significant Bit of that channel in Pixel (0,0) to one. In the other two channels it will be set to 0.
+To encode the data, we first need to encode which channel has been chosen. This is done by setting the least significant bit of that channel in pixel (0,0) to one. In the other two channels it will be set to 0.
 
-Now the actual encoding of the message starts. The data is saved by changing the LSB of all the pixels that are detected as Edge. The data will only be saved in the other two channels starting from the top left and continuing row by row. This results in us having one channel containing the mask wihle the other two transmit the data.
+Now the actual encoding of the message starts. The data is saved by changing the LSB of all the pixels that are detected as edge. The data will only be saved in the other two channels starting from the top left and continuing row by row. This results in us having one channel containing the mask wihle the other two transmit the data.
 
 ## SSDB: Randomly Spaced LSB
 
 This codec randomly chooses which byte to use to save the next bit of the data using the LSB method.
-If we would use true randomness there would be no way that the data could be decoded. 
+If we used true randomness there would be no way that the data could be decoded. 
 That's why the use of a password is necessary. It gets hashed and then used as the seed for the random number generation.
 
-One thing to note is that, as the bytes of which the LSB is changed are chosen randomly, the actual amount of bits that can 
-be stored does not directly correlate to the amount of bits actually viable. As it would become harder and harder to hit the last byte
+One thing to note is that, as the bytes of which the LSB is changed are chosen randomly, the actual number of bits that can 
+be stored does not directly correlate to the number of bits actually viable. As it would become harder and harder to hit the last byte
 that has not already been changed.
 
 ## Noise: Embedding in Noise
