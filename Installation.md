@@ -1,7 +1,14 @@
-Stego Suite uses [Hatch](https://hatch.pypa.io) for dependency management and virtual environments. Hatch can be installed with `pip install hatch` among [other methods](https://hatch.pypa.io/latest/install/).
+Stego Suite uses [Hatch](https://hatch.pypa.io) for dependency management and virtual environments. Hatch can be installed with 
+```shell
+$ pip install hatch
+```
+among [other methods](https://hatch.pypa.io/latest/install/).
 
-Once you have hatch, all you need to do is run `hatch run main` in the repository root to launch the app. Hatch will automatically take care of running the app in a virtual environment with the necessary dependencies.
+Once you have hatch, all you need to do is run this in the repository root to launch the app. Hatch will automatically take care of running the app in a virtual environment with the necessary dependencies.
 
+```shell 
+$ hatch run main
+``` 
 ## Manual installation
 These are the instructions if you want to get the project running but hatch isn't working.
 
