@@ -7,6 +7,7 @@ The following codecs are implemented:
 - [SSDB: Randomly Spaced LSB](#ssdb-randomly-spaced-lsb)
 - [Noise: Embedding in Noise](#noise-embedding-in-noise)
 - [Not: Inverted LSB](#not-inverted-lsb)
+- [Concat: Data Concatenation](#concat-data-concatenation)
 
 ## LSB: Least Significant Bit
 
@@ -53,5 +54,9 @@ that has not already been changed.
 TODO
 
 ## Not: Inverted LSB
+
+TODO
+
+## Concat: Data Concatenation
 
 TODO
