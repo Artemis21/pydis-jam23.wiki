@@ -22,7 +22,7 @@ git clone https://github.com/Artemis21/pydis-jam23
 ```shell
 cd pydis-jam23/
 ```
-> 3.1 at this point you can also activate a venv if you want: `python -m venv venv`
+> 3.1 at this point you can also activate a venv if you want: `python3.11 -m venv venv`
 
 4.  install dependencies 
 ```shell
