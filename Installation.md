@@ -4,13 +4,13 @@ $ pip install hatch
 ```
 among [other methods](https://hatch.pypa.io/latest/install/).
 
-Once you have hatch, all you need to do is run this in the repository root to launch the app. Hatch will automatically take care of running the app in a virtual environment with the necessary dependencies.
+Once you have Hatch installed, all you need to do is run this in the repository root to launch the app. Hatch will automatically take care of running the app in a virtual environment with the necessary dependencies.
 
 ```shell 
 $ hatch run main
 ``` 
 ## Manual installation
-These are the instructions if you want to get the project running but hatch isn't working.
+These are the instructions if you want to get the project running, but Hatch isn't working.
 
 1. have [python 3.11](https://www.python.org/downloads/release/python-3110/) installed
 
