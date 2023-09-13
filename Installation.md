@@ -16,7 +16,7 @@ These are the instructions if you want to get the project running, but Hatch isn
 
 2. clone the repo
 ```shell
-$ git clone github.com/Artemis21/pydis-jam23
+$ [git clone github.com/Artemis21/pydis-jam23](https://github.com/Artemis21/pydis-jam23.git)
 ```
 3. move into the directory 
 ```shell
