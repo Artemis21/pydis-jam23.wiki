@@ -11,7 +11,11 @@ The following codecs are implemented:
 
 ## LSB: Least Significant Bit
 
-TODO
+Computers store images as a list of numbers, each of which represents a colour. The LSB codec hides data in an image by adding or subtracting one from some of these numbers, so that we can decide whether each one is odd or even. When we want to retrieve the data from the image, the LSB codec can use these tiny bits of information - whether each number is odd or even - to decode our message. This works because even though we only store a tiny amount of data in each number, there are lots and lots of numbers in each image. And because we're only changing each colour by a small amount each way, the visual change to the image is not noticeable when you look at it.
+
+More technically, the LSB codec works by storing data in the least significant bit of every byte of image data. The message is also prefixed with a variable length integer representing the message length, so that we can tell where the message ends (variable length is used to prevent the large block of zeroes that would come with eg. a 64 bit integer from giving the presence of a message away).
+
+You will notice two options when using the LSB codec. The first, "bits", specifies how many bits from each byte to change. This can be anything between one (the default) and eight: higher values mean that more data can be stored in a smaller image, but they make the changes to the image more noticeable. When the second option - "MSB" - is enabled, the codec will store data in the *most* significant bits instead of least. This intentionally makes the changes to the image *more* obvious, and is not intended for practical steganography. You can make some pretty cool pictures though :)
 
 ## Edges: Edge Embedding
 
