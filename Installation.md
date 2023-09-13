@@ -15,8 +15,8 @@ These are the instructions if you want to get the project running, but Hatch isn
 1. have [python 3.11](https://www.python.org/downloads/release/python-3110/) installed
 
 2. clone the repo
-```shell
-$ [git clone github.com/Artemis21/pydis-jam23](https://github.com/Artemis21/pydis-jam23.git)
+```bash
+git clone https://github.com/Artemis21/pydis-jam23
 ```
 3. move into the directory 
 ```shell
