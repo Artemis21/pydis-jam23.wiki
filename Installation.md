@@ -31,6 +31,9 @@ cd pydis-jam23/
 pip install numpy~=1.25.1 Flask~=2.3.3 Pillow~=10.0.0
 ```
 5. run the project
+```shell
+cd /src
+```
 
 > 5.1. To open the GUI:
 ``` shell
