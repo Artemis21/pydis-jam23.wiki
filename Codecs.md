@@ -55,4 +55,18 @@ TODO
 
 ## Concat: Data Concatenation
 
-TODO
+The data concatenation method appends data(bytes) to the beginning of the image using a
+custom encoding format. The custom encoding works by mainly using two basic operations
+which firstly is a bit shift followed by a XOR operation. For more detail, 
+secret[i] (left shift by 1)(then XOR the result with original) secret[i]. This data
+is stored in-between a START and END header bytes so that data in it can be easily 
+identified by the decoding process.
+
+In order to get decode and retrieve extra data within the image, the retriever should
+make sure their secret's characters consists of alphabet(Caps included) and numbers
+otherwise the secret will be hard make out. This is because the decoding process guesses
+if the char could be part of the secret hence why it could be hard to read if you not
+considering the above charset. Once secret is decoded it will be written onto the 
+image itself aswell as extracting it.
+
+usage: echo <secret> | python -m pydis_jam23 -p <image> --concat
