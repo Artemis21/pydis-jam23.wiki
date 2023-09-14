@@ -1,6 +1,6 @@
 > *Steganography:* the art or practice of concealing a message, image, or file within another message, image, or file.
 
-Stego Suite is a toolkit allowing you to hide messages inside images via a range of methods (referred to as "codecs"), and extract the messages using the same codecs.
+**Stego Suite** is a toolkit allowing you to hide messages inside images via a range of methods (referred to as "codecs"), and extract the messages using the same codecs.
 
 Get started with [[installation instructions|Installation]], go straight to the [[guide|Guide]] or see [[a list of codecs|Codecs]].
 
