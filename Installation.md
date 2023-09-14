@@ -12,13 +12,14 @@ hatch run main
 ## Manual installation
 These are the instructions if you want to get the project running, but Hatch isn't working.
 
-1. have [python 3.11](https://www.python.org/downloads/release/python-3110/) installed
+1. Have [python 3.11](https://www.python.org/downloads/release/python-3110/) installed
 
-2. clone the repo
+2. Clone the repo
 ```bash
 git clone https://github.com/Artemis21/pydis-jam23
 ```
-3. move into the directory 
+
+3. Move into the directory 
 ```shell
 cd pydis-jam23/
 ```
@@ -26,11 +27,12 @@ cd pydis-jam23/
 `python3.11 -m venv venv`
 `source venv/bin/activate`
 
-4.  install dependencies 
+4. Install dependencies 
 ```shell
 pip install numpy~=1.25.1 Flask~=2.3.3 Pillow~=10.0.0
 ```
-5. install the project
+
+5. Install the project
 ```shell
 pip install -e .
 ```
@@ -40,7 +42,7 @@ pip install -e .
 python -m src.pydis_jam23
 ```
 
-> 5.2. to display CLI help
+> 5.2. To display CLI help
 ```shell
 python -m src.pydis_jam23 -h
 ```
