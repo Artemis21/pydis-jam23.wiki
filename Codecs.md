@@ -1,4 +1,4 @@
-**Stego Suite** provides a number of methods for hiding a message within an image, some practical and some less so. These methods are referred to as *codecs*.
+Stego Suite provides a number of methods for hiding a message within an image, some practical and some less so. These methods are referred to as *codecs*.
 
 The following codecs are implemented:
 
@@ -19,7 +19,7 @@ You will notice two options when using the LSB codec. The first, "bits", specifi
 
 ## Edges: Edge Embedding
 
-To hide the data, this codec uses the edges of objects detected in the image. This aims to ensure that the data cannot be read by someone looking at all the least significant bits in the image.
+To hide the data, this codec uses the **edges** of objects detected in the image. This aims to ensure that the data cannot be read by someone looking at all the least significant bits in the image.
 
 This method only works if the image has more than one channel, and each channel is represented by one byte per pixel. For it to achieve good results, the image should not be too uniform
 
@@ -51,7 +51,7 @@ One thing to note is that, as the bytes for which the LSB is changed are chosen 
 
 As explained above, the LSB encoding stores encoded date in the Least Significant Bit within each byte of the file. However, this process may reveal a problem when using an image on the web. With access to the original file, it is reasonably simple to compare the two files byte-for-byte, revealing any changes made to the file. This can expose the changed bits and in-turn, your encoded message.
 
-This codec hides your message in the same was as LSB, but uses an image of random noise (each pixel is randomised). This means that it is impossible to tell which bits have been changed, as the "source image" is completely random.
+This codec hides your message in the same was as LSB, but uses an image of **random noise** instead. This means that it is impossible to tell which bits have been changed, as the "source image" is completely random.
 
 ## Not: Inverted LSB
 
